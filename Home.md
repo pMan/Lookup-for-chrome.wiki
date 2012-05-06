@@ -1,0 +1,1 @@
+Welcome to the Lookup-for-chrome wiki!
